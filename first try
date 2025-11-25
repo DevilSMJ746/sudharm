@@ -1,0 +1,129 @@
+
+Action: file_editor create /app/frontend/src/content.js --file-text "import { Heart, Coffee, Sun, Music, Smile, Star } from 'lucide-react';
+
+// ==================================================================================================
+// 🎁 CUSTOMIZE YOUR GIFT HERE 🎁
+// ==================================================================================================
+
+// 1. HERO SECTION (The first thing they see)
+export const heroContent = {
+  badgeText: \"Bestie Edition\",
+  titlePrefix: \"To My Favorite\",
+  titleHighlight: \"Mahi\", // This part gets the gradient color
+  subtitle: \"A little digital corner to celebrate how awesome you are.\",
+  buttonText: \"Open Your Gift\"
+};
+
+// 2. MEMORY LANE (Photos)
+// Tip: You can use URLs from Unsplash or put your own image files in the 'public' folder and reference them like \"/my-photo.jpg\"
+export const memories = [
+  {
+    id: 1,
+    image: \"https://pin.it/1ys6A4kMb\",
+    caption: \"Always there for you ✨\",
+    date: \"till the end\"
+  },
+  {
+    id: 2,
+    image: \"https://pin.it/6Wo9PfJNH\",
+    caption: \"you have a special place in my heart\",
+    date: \"Always\"
+  },
+  {
+    id: 3,
+    image: \"https://pin.it/o0okJCsJP\",
+    caption: \"moments with you are the best 🌍\",
+    date: \"the day we'll meet\"
+  },
+  {
+    id: 4,
+    image: \"https://pin.it/5ZhsjmqPF\",
+    caption: \"sharing our thoghts 🤪\",
+    date: \"everyday\"
+  }
+];
+
+// 3. REASONS WHY YOU'RE THE BEST
+// You can change the icons to: Heart, Coffee, Sun, Music, Smile, Star
+export const reasons = [
+  { 
+    icon: Heart, 
+    color: \"text-primary\", 
+    title: \"Always There\", 
+    desc: \"For picking up my calls at 2 AM.\" 
+  },
+  { 
+    icon: Coffee, 
+    color: \"text-amber-600\", 
+    title: \"Coffee Buddy\", 
+    desc: \"Knowing exactly about my taste.\" 
+  },
+  { 
+    icon: Sun, 
+    color: \"text-accent\", 
+    title: \"Ray of Sunshine\", 
+    desc: \"You brighten up even the gloomiest days.\" 
+  },
+  { 
+    icon: Music, 
+    color: \"text-purple-500\", 
+    title: \"Music Taste\", 
+    desc: \"For introducing me to the best bops.\" 
+  },
+  { 
+    icon: Smile, 
+    color: \"text-pink-500\", 
+    title: \"Best Laugh\", 
+    desc: \"Your laugh is literally contagious.\" 
+  },
+  { 
+    icon: Star, 
+    color: \"text-yellow-500\", 
+    title: \"Simply You\", 
+    desc: \"Just for being your amazing self.\" 
+  },
+];
+
+// 4. FRIENDSHIP QUIZ
+export const quizQuestions = [
+  {
+    question: \"Where did we first meet?\",
+    options: [\"School\", \"Coffee Shop\", \"Through a friend\", \"Internet\"],
+    answer: 4 // 0 is the first option, 1 is the second, etc.
+  },
+  {
+    question: \"What is my go-to coffee order?\",
+    options: [\"Black Coffee\", \"Oat Milk Latte\", \"Cappuccino\", \"Matcha\"],
+    answer: 3
+  },
+  {
+    question: \"Who is the better listner?\",
+    options: [\"You\", \"Me (Obviously)\", \"Neither\", \"Uber\"],
+    answer: 2
+  }
+];
+
+// 5. PLAYLIST
+export const playlist = [
+  { id: 1, title: \"Best Friend\", artist: \"Saweetie, Doja Cat\", duration: \"2:36\" },
+  { id: 2, title: \"Count on Me\", artist: \"Bruno Mars\", duration: \"3:17\" },
+  { id: 3, title: \"Dancing Queen\", artist: \"ABBA\", duration: \"3:50\" },
+  { id: 4, title: \"Wannabe\", artist: \"Spice Girls\", duration: \"2:53\" },
+];
+
+// 6. VIRTUAL ENVELOPE (The Surprise)
+export const envelopeContent = {
+  title: \"Surprise! 🎉\",
+  subtitle: \"This is a coupon good for:\",
+  couponText: \"1 Free Pizza Night 🍕\",
+  couponSubtext: \"(My treat, anytime you want!)\",
+  footer: \"Terms & Conditions: Must be redeemed with me. No expiration date.\"
+};
+
+// 7. FOOTER
+export const footerContent = {
+  text: \"Made with ❤️ for my best friend\",
+  copyright: \"Bestie Inc.\"
+};
+"
+Observation: Create successful: /app/frontend/src/content.js
